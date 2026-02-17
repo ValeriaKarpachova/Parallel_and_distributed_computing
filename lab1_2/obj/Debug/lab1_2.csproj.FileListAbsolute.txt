@@ -1,0 +1,7 @@
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\bin\Debug\lab1_2.exe.config
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\bin\Debug\lab1_2.exe
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\bin\Debug\lab1_2.pdb
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\obj\Debug\lab1_2.csproj.AssemblyReference.cache
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\obj\Debug\lab1_2.csproj.CoreCompileInputs.cache
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\obj\Debug\lab1_2.exe
+C:\Git Repositories\Parallel_and_distributed_computing\lab1_2\obj\Debug\lab1_2.pdb
