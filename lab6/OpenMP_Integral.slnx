@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenMP_Integral/OpenMP_Integral.vcxproj" Id="f27d220e-a9d0-4709-8708-4bb30f6b91b7" />
+</Solution>
