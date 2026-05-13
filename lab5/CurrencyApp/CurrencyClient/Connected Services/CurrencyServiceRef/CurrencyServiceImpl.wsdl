@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="CurrencyServiceImpl" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8100/CurrencyService?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8100/CurrencyService?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8100/CurrencyService?xsd=xsd2" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ICurrencyService_GetCurrencyFullName_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCurrencyFullName" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_GetCurrencyFullName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCurrencyFullNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_ExpandCurrenciesInText_InputMessage">
+    <wsdl:part name="parameters" element="tns:ExpandCurrenciesInText" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_ExpandCurrenciesInText_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ExpandCurrenciesInTextResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_GetSupportedCurrencies_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSupportedCurrencies" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_GetSupportedCurrencies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSupportedCurrenciesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_ConvertCurrency_InputMessage">
+    <wsdl:part name="parameters" element="tns:ConvertCurrency" />
+  </wsdl:message>
+  <wsdl:message name="ICurrencyService_ConvertCurrency_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ConvertCurrencyResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ICurrencyService">
+    <wsdl:operation name="GetCurrencyFullName">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICurrencyService/GetCurrencyFullName" message="tns:ICurrencyService_GetCurrencyFullName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICurrencyService/GetCurrencyFullNameResponse" message="tns:ICurrencyService_GetCurrencyFullName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ExpandCurrenciesInText">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICurrencyService/ExpandCurrenciesInText" message="tns:ICurrencyService_ExpandCurrenciesInText_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICurrencyService/ExpandCurrenciesInTextResponse" message="tns:ICurrencyService_ExpandCurrenciesInText_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSupportedCurrencies">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICurrencyService/GetSupportedCurrencies" message="tns:ICurrencyService_GetSupportedCurrencies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICurrencyService/GetSupportedCurrenciesResponse" message="tns:ICurrencyService_GetSupportedCurrencies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ConvertCurrency">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICurrencyService/ConvertCurrency" message="tns:ICurrencyService_ConvertCurrency_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICurrencyService/ConvertCurrencyResponse" message="tns:ICurrencyService_ConvertCurrency_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ICurrencyService" type="tns:ICurrencyService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetCurrencyFullName">
+      <soap:operation soapAction="http://tempuri.org/ICurrencyService/GetCurrencyFullName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExpandCurrenciesInText">
+      <soap:operation soapAction="http://tempuri.org/ICurrencyService/ExpandCurrenciesInText" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSupportedCurrencies">
+      <soap:operation soapAction="http://tempuri.org/ICurrencyService/GetSupportedCurrencies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConvertCurrency">
+      <soap:operation soapAction="http://tempuri.org/ICurrencyService/ConvertCurrency" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CurrencyServiceImpl">
+    <wsdl:port name="BasicHttpBinding_ICurrencyService" binding="tns:BasicHttpBinding_ICurrencyService">
+      <soap:address location="http://localhost:8100/CurrencyService" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
