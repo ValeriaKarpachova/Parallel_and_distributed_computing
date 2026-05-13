@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CurrencyClient/CurrencyClient.csproj" Id="2af90401-ced6-4db3-862f-ff776d225712" />
+  <Project Path="CurrencyHost/CurrencyHost.csproj" Id="fd8d36a4-86b5-44fc-a492-d1f101821941" />
+  <Project Path="CurrencyService/CurrencyService.csproj" Id="264105f2-fefb-4261-b261-b1a2bd9984d9" />
+</Solution>
